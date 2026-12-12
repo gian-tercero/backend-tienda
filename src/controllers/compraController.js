@@ -1,4 +1,4 @@
-const db = require("../config/database");
+const db = require("../config/Database")
 
 exports.finalizarCompra = async (req, res) => {
   const { id } = req.params;

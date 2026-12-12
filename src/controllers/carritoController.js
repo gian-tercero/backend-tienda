@@ -1,4 +1,4 @@
-const db = require("../config/database");
+const db = require("../config/Database")
 
 function idValido(id) {
   return /^\d+$/.test(String(id)) && Number(id) > 0;
