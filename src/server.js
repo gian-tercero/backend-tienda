@@ -11,7 +11,10 @@ const db = require("./config/Database");
 const app = express();
 
 app.use(cors({
-  origin: ["http://localhost:3000"],
+  origin: [
+    "http://localhost:3000",
+    "https://frontend-tienda-sigma.vercel.app"
+  ],
   methods: ["GET", "POST", "PUT", "DELETE"]
 }));
 
